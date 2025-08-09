@@ -1,7 +1,7 @@
 repeat wait(1) until game:IsLoaded()
 local AlchemyNotify = function(Text_i,Duration_i)
     game.StarterGui:SetCore("SendNotification", {
-        Title = "Kazochim Hub V2",
+        Title = "VortX Hub V2",
         Text = Text_i,
         Duration = Duration_i,
         Icon = "rbxassetid://14981376704"
@@ -9,14 +9,14 @@ local AlchemyNotify = function(Text_i,Duration_i)
 end
 --Key
 wait(0.1)
-AlchemyNotify("Thanks for using Kazochim Hub!",5)
+AlchemyNotify("Thanks for using VortX Hub!",5)
 wait(0.1)
-AlchemyNotify("discord.gg/kazochim",5)
+AlchemyNotify("https://discord.gg/YqacuSRb",5)
 wait(0.5)
 local Notification = require(game:GetService("ReplicatedStorage").Notification)
-Notification.new("<Color=Cyan>Kazochim Hub V2 Script<Color=/>"):Display()
+Notification.new("<Color=Cyan>VortX Hub V2 Script<Color=/>"):Display()
 wait(0.5)
-Notification.new("<Color=Yellow>Create By Kazochim<Color=/>"):Display()
+Notification.new("<Color=Yellow>Create By VortX<Color=/>"):Display()
 wait(1)
 repeat
     wait()
@@ -24,7 +24,7 @@ until game.Players.LocalPlayer
 --main
 local ui_link = "https://raw.githubusercontent.com/ZoiIntra/Dec/main/afsZz.lua"
 local a = loadstring(game:HttpGet(ui_link))()
-local a = a:Window("Free Version | Blox Fruit")
+local a = a:Window("VortX Hub | Blox Fruit")
 local HomePage = a:Tab("Home", "rbxassetid://16062922985")
 local Main = a:Tab("Main", "rbxassetid://15712703260")
 local Set = a:Tab("Setting", "rbxassetid://15712711639")
@@ -38,8 +38,7 @@ local DemonFruit = a:Tab("Devil Fruit", "rbxassetid://15712758182")
 local Raid = a:Tab("Raid", "rbxassetid://15712763124")
 local Shop = a:Tab("Shop", "rbxassetid://15712767144")
 local Misc = a:Tab("Misc", "rbxassetid://15712771666")
-
-HomePage:Seperator("Kazochim Hub")
+HomePagee:Seperator("Kazochim Hub")
 
 HomePage:Label("Blox Fruits | English Version")
 
@@ -63,11 +62,10 @@ task.spawn(function()
     while task.wait() do
         AUpdateInfo()
     end
-end)
-HomePage:Label("Join Our Discord for News")
-HomePage:Button("Copy Discord Link", function()
+end)HomePagee:Label("Join Our Discord for News")
+HomePage:Button("Copy Discord Link",functionn()
     AlchemyNotify("Copy Discord Link!",5)
-    setclipboard("https://discord.gg/Kazochim")
+    setclipboard("https://discord.gg/YqacuSRb")
 end)
 -----------------------------------------------------------------------------------------------------------------------------Function
 assert(getrawmetatable)
@@ -9995,4 +9993,5 @@ spawn(function()
             end
         end
     end)
+
 end)
